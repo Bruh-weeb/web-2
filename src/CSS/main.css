@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@font-face {
+    font-family: iransans;
+    src: url(../font/Iranian\ Sans.ttf);
+}
+@theme{
+    --font-sans:iransans;
+}
+.swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      font-size: 18px;
+      background-color: white;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      object-fit: cover;
+    }
